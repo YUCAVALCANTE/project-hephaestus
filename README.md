@@ -1,4 +1,4 @@
-<p align="center"><a href="https://yucavalcante.com/project-hephaestus/"><img src="docs/img/capa.jpg" alt="Project Hephaestus: cristal iridescente de faces em degraus sobre fundo preto" width="100%"></a></p>
+<p align="center"><a href="https://yucavalcante.com/project-hephaestus/"><img src="docs/img/capa.jpg" alt="Project Hephaestus: o nome crescido como um cristal de bismuto, em degraus coloridos, sobre cristais em brasa" width="100%"></a></p>
 
 # Project Hephaestus
 
